@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="test()">Run</button>
+
+<script>
+function test() {
+    try {
+        let x = y; // error
+    } catch (err) {
+        document.body.innerHTML += "Caught Error<br>";
+    } finally {
+        document.body.innerHTML += "Finally alwgays runs<br>";
+    }
+}
+</script>
+
+</body>
+</html>

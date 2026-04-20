@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="test()">check array</button>
+    <script>
+        function test()
+        {
+           try{
+            let arr=[1,2,3];
+            if(!arr[5]) throw Error ("indax out of range");
+           }
+        catch(err)
+        {
+            document.body.innerHTML+=err.message+"<br>";
+
+        }
+    }
+
+    </script>
+</body>
+</html>
